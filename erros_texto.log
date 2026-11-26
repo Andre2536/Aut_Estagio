@@ -1,0 +1,1806 @@
+
+[2025-11-05 17:23:25.818911] Erro na linha 2:
+Unidade: 248 | Carteira: 2011020137004 | Mensagem de erro capturada: 0000 - Erro desconhecido
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:23:37.174903] Erro na linha 3:
+Unidade: 185 | Carteira: 1854185000257003 | Mensagem de erro capturada: 0000 - Erro desconhecido
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:23:53.673458] Erro na linha 4:
+Unidade: 63 | Carteira: 20047320885 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:24:05.524107] Erro na linha 5:
+Unidade: 2 | Carteira: 1017694016 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:24:22.041612] Erro na linha 6:
+Unidade: 63 | Carteira: 20074147650 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:24:36.118784] Erro na linha 8:
+Unidade: 63 | Carteira: 20075076098 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:25:09.466781] Erro na linha 11:
+Unidade: 63 | Carteira: 20075275856 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:25:30.331706] Erro na linha 14:
+Unidade: 63 | Carteira: 20072696745 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:25:41.752731] Erro na linha 15:
+Unidade: 865 | Carteira: 4086001310009 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5002 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:26:15.890665] Erro na linha 17:
+Unidade: 63 | Carteira: 20069248311 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:26:27.272863] Erro na linha 18:
+Unidade: 3 | Carteira: 4102500257106 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:26:38.628370] Erro na linha 19:
+Unidade: 865 | Carteira: 3800214034007 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5002 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:26:49.991899] Erro na linha 20:
+Unidade: 90 | Carteira: 2006511010110 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:27:57.515458] Erro na linha 24:
+Unidade: 63 | Carteira: 20075437422 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:28:08.880476] Erro na linha 25:
+Unidade: 865 | Carteira: 32000017307 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5002 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:28:25.395760] Erro na linha 26:
+Unidade: 63 | Carteira: 20060963336 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:29:28.852995] Erro na linha 31:
+Unidade: 86 | Carteira: 4067921000 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:30:18.657051] Erro na linha 34:
+Unidade: 63 | Carteira: 20069486719 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:30:38.389778] Erro na linha 36:
+Unidade: 63 | Carteira: 20065714784 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:30:51.305424] Erro na linha 37:
+Unidade: 2 | Carteira: 1006734119 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:31:02.671884] Erro na linha 38:
+Unidade: 89 | Carteira: 6699500019002 | Mensagem de erro capturada: 0000 - Erro desconhecido
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:31:30.657203] Erro na linha 40:
+Unidade: 8 | Carteira: 125901496209 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:31:42.022057] Erro na linha 41:
+Unidade: 97 | Carteira: 9002007151322 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:32:43.317842] Erro na linha 45:
+Unidade: 3 | Carteira: 3510321609998 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-05 17:32:54.682785] Erro na linha 46:
+Unidade: 2 | Carteira: 1000041022 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.60); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff75edc7a05
+	0x7ff75edc7a60
+	0x7ff75eb416ad
+	0x7ff75eb9a13e
+	0x7ff75eb9a44c
+	0x7ff75ebeebe7
+	0x7ff75ebeb8fb
+	0x7ff75eb8b068
+	0x7ff75eb8be93
+	0x7ff75f0829a0
+	0x7ff75f07ce20
+	0x7ff75f09cc15
+	0x7ff75ede309e
+	0x7ff75edead8f
+	0x7ff75edd0be4
+	0x7ff75edd0d9f
+	0x7ff75edb67f8
+	0x7ff8afef7034
+	0x7ff8b09bcec1
+
+
+================================================================================
+
+[2025-11-19 13:08:43.172193] Erro na linha 2:
+Unidade: 199 | Carteira: 1995011001500006 | Mensagem de erro capturada: 0000 - Erro desconhecido
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:08:54.565744] Erro na linha 3:
+Unidade: 35 | Carteira: 354300004734003 | Mensagem de erro capturada: 0000 - Erro desconhecido
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:09:19.227782] Erro na linha 7:
+Unidade: 63 | Carteira: 20047320885 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:09:38.784647] Erro na linha 11:
+Unidade: 199 | Carteira: 1995011001500006 | Mensagem de erro capturada: 0000 - Erro desconhecido
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:09:50.188332] Erro na linha 12:
+Unidade: 35 | Carteira: 354300004734003 | Mensagem de erro capturada: 0000 - Erro desconhecido
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:10:06.689784] Erro na linha 13:
+Unidade: 63 | Carteira: 20047320885 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:10:24.943707] Erro na linha 15:
+Unidade: 63 | Carteira: 20074147650 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:10:36.290416] Erro na linha 16:
+Unidade: 2 | Carteira: 1000481022 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:10:47.259031] Erro na linha 17:
+Unidade: 99 | Carteira: 4213752777700 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:10:58.787283] Erro na linha 18:
+Unidade: 2 | Carteira: 1013672115 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:11:11.233460] Erro na linha 19:
+Unidade: 45 | Carteira: 3558436895754 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:11:27.796748] Erro na linha 20:
+Unidade: 63 | Carteira: 20071937560 | Mensagem de erro capturada: Nenhum pop-up visível para capturar.
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:12:45.748754] Erro na linha 25:
+Unidade: 3 | Carteira: 5440008099001 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:13:13.731703] Erro na linha 27:
+Unidade: 994 | Carteira: 2570270741010 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5002 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:13:25.038865] Erro na linha 28:
+Unidade: 15 | Carteira: 1360012558600 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:14:26.298580] Erro na linha 32:
+Unidade: 86 | Carteira: 5000489507100 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:14:37.559489] Erro na linha 33:
+Unidade: 99 | Carteira: 4204565840011 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================
+
+[2025-11-19 13:14:48.848414] Erro na linha 34:
+Unidade: 3 | Carteira: 3220472000010 | Mensagem de erro capturada: Pedido de consulta dos dados do beneficiario retornou erro: 5001 - MENSAGEM NAO CADASTRADA
+Traceback (most recent call last):
+  File "c:\Users\andre.cmartins\Documents\Teste_aut\Ref_erros.py", line 129, in <module>
+    botao_atualizar = driver.find_element(
+        By.XPATH, "//span[@class='po-icon po-icon-refresh po-clickable']"
+    )
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 926, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\andre.cmartins\Documents\Teste_aut\venv\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='po-icon po-icon-refresh po-clickable']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff64a20a235
+	0x7ff649f62630
+	0x7ff649cf16dd
+	0x7ff649d4a27e
+	0x7ff649d4a58c
+	0x7ff649d9ed77
+	0x7ff649d9baba
+	0x7ff649d3b0ed
+	0x7ff649d3bf63
+	0x7ff64a235d60
+	0x7ff64a22fe8a
+	0x7ff64a251005
+	0x7ff649f7d71e
+	0x7ff649f84e1f
+	0x7ff649f6b7c4
+	0x7ff649f6b97f
+	0x7ff649f518e8
+	0x7fff9efc7034
+	0x7fffa06fcec1
+
+
+================================================================================

@@ -17,7 +17,7 @@ USUARIO = os.getenv('USUARIO')
 SENHA = os.getenv('SENHA')
 
 LINHA_INICIAL = 0
-CAMINHO_ATUAL = r'C:\Users\andre.cmartins\Documents\Teste_aut\rev_18_11.xlsx'
+CAMINHO_ATUAL = r'C:\Users\andre.cmartins\Documents\Teste_aut\Exemplo.xlsx'
 CAMINHO_REC= r'C:\Users\andre.cmartins\Documents\Teste_aut\linhas_at.log'
 CAMINHO_ER= r'C:\Users\andre.cmartins\Documents\Teste_aut\refazer_18.log'
 
